@@ -38,8 +38,7 @@ hxxps://git（删）hub[.]com/FShH1997/link-restorer
 实测效果：
 
 
-![选中被干扰的链接文字后，脚本弹出浮层并还原出真实地址](https://github.com/user-attachments/assets/589cc36c-6574-46d5-a0b5-4f072fca48bb)
-
+![选中被干扰的链接文字后，脚本弹出浮层并还原出真实地址](demo.png)
 ## 识别范围
 
 能处理的干扰写法：
