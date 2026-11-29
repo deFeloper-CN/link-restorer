@@ -16,7 +16,7 @@
 
 安装脚本（任选其一）：
 
-- Greasy Fork 安装页：`（发布后填写）`
+- Greasy Fork 安装页：https://greasyfork.org/zh-CN/scripts/608020-网址链接去和谐还原器
 - GitHub raw 直链：https://raw.githubusercontent.com/deFeloper-CN/link-restorer/main/link-restorer.user.js
 - Gitee raw 直链（国内备用）：`（同步后填写）`
 
@@ -59,6 +59,11 @@ hxxps://git（删）hub[.]com/deFeloper-CN/link-restorer
 脚本只在本地处理你选中的文字，不上传任何数据，不访问第三方服务，不读取 Cookie 或浏览历史。
 
 ## 更新记录
+
+### 0.1.3
+
+- 补充英文描述，满足 Greasy Fork 发布要求
+- 上架 Greasy Fork：https://greasyfork.org/zh-CN/scripts/608020-网址链接去和谐还原器
 
 ### 0.1.2
 
