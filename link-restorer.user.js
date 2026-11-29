@@ -1,18 +1,18 @@
 // ==UserScript==
 // @name         网址链接去和谐还原器
 // @name:en      Link Restorer
-// @namespace    https://github.com/FShH1997/link-restorer
-// @version      0.1.1
+// @namespace    https://github.com/deFeloper-CN/link-restorer
+// @version      0.1.2
 // @description  选中网页上被插入干扰字符的链接文本，自动还原并在旁边显示可点击的链接。只在选中时触发，不自动跳转。
-// @author       FShH1997
+// @author       deFeloper-CN
 // @match        *://*/*
 // @grant        GM_openInTab
 // @grant        GM_setClipboard
 // @run-at       document-idle
 // @license      MIT
-// @homepageURL  https://github.com/FShH1997/link-restorer
-// @updateURL    https://raw.githubusercontent.com/FShH1997/link-restorer/main/link-restorer.user.js
-// @downloadURL  https://raw.githubusercontent.com/FShH1997/link-restorer/main/link-restorer.user.js
+// @homepageURL  https://github.com/deFeloper-CN/link-restorer
+// @updateURL    https://raw.githubusercontent.com/deFeloper-CN/link-restorer/main/link-restorer.user.js
+// @downloadURL  https://raw.githubusercontent.com/deFeloper-CN/link-restorer/main/link-restorer.user.js
 // ==/UserScript==
 
 (function () {
