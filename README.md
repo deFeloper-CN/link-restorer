@@ -17,7 +17,7 @@
 安装脚本（任选其一）：
 
 - Greasy Fork 安装页：`（发布后填写）`
-- GitHub raw 直链：https://raw.githubusercontent.com/FShH1997/link-restorer/main/link-restorer.user.js
+- GitHub raw 直链：https://raw.githubusercontent.com/deFeloper-CN/link-restorer/main/link-restorer.user.js
 - Gitee raw 直链（国内备用）：`（同步后填写）`
 
 从 raw 直链安装后，脚本头部带有 `@updateURL` 和 `@downloadURL`，管理器会自动检查更新。注意：新装或更新脚本后，需要**刷新已打开的页面**才会生效——用户脚本只在页面加载时注入。
@@ -33,12 +33,12 @@
 
 安装好脚本后，可以直接在本页面测试。把下面这行文字**整行选中**，脚本会在旁边弹出浮层，还原出本项目的地址（示例里混用了 `hxxps`、括号插字、`[.]` 三种常见干扰写法）：
 
-hxxps://git（删）hub[.]com/FShH1997/link-restorer
+hxxps://git（删）hub[.]com/deFeloper-CN/link-restorer
 
 实测效果：
 
-
 ![选中被干扰的链接文字后，脚本弹出浮层并还原出真实地址](demo.png)
+
 ## 识别范围
 
 能处理的干扰写法：
@@ -59,6 +59,10 @@ hxxps://git（删）hub[.]com/FShH1997/link-restorer
 脚本只在本地处理你选中的文字，不上传任何数据，不访问第三方服务，不读取 Cookie 或浏览历史。
 
 ## 更新记录
+
+### 0.1.2
+
+- 仓库地址随作者 GitHub 用户名变更，更新脚本头部与文档中的所有链接
 
 ### 0.1.1
 
